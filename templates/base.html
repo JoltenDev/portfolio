@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ site.short_name }}'s Portfolio{% endblock %}</title>
+
+    <link rel="stylesheet" href="static/main.css">
+    <link rel="stylesheet" href="static/nav.css">
+    <link rel="stylesheet" href="static/about.css">
+    <link rel="stylesheet" href="static/projects.css">
+    <link rel="stylesheet" href="static/contact.css">
+    <script src="static/main.js" defer></script>
+</head>
+<body>
+    <section class="hero is-primary animate__animated animate__fadeInDown">
+        <div class="hero-body has-text-centered">
+            <figure class="image is-128x128 is-inline-block">
+                <img src="dynamic/images/logo_transparent.png" loading="lazy" alt="SirDantay's/Site Logo" />
+            </figure>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <header class="section has-text-centered animate__animated animate__fadeInDown">
+        <h1 class="title is-1 has-text-primary">{{ site.name }}</h1>
+        <nav class="buttons is-centered">
+            <a class="button is-ghost has-text-primary-45" href="#about">About</a>
+            <a class="button is-ghost has-text-primary-45" href="#projects">Projects</a>
+            <a class="button is-ghost has-text-primary-45" href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer py-5 has-background-dark has-text-light animate__animated animate__fadeInUp">
+        <div class="container">
+            <div class="columns">
+
+                <!-- Bio -->
+                <div class="column is-5">
+                    <p class="title is-5 has-text-white">{{ site.short_name }}</p>
+                    <p class="is-size-6 has-text-grey-lighter">
+                        This is a small site I've created to showcase the projects I have developed and excited to share with all of you! Thank you for taking the time to view them.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="column is-offset-1">
+                    <p class="heading has-text-grey-light">Links</p>
+                    <ul>
+                        <li class="mb-2"><a class="has-text-grey-lighter" href="#about">About</a></li>
+                        <li class="mb-2"><a class="has-text-grey-lighter" href="#projects">Projects</a></li>
+                        <li class="mb-2"><a class="has-text-grey-lighter" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Connect -->
+                <div class="column is-4">
+                    <p class="heading has-text-grey-light">Connect</p>
+                    <p class="mb-3 has-text-grey-lighter">{{ site.email }}</p>
+                    <div class="buttons">
+                        <a class="button is-small is-light is-outlined" href="{{ site.github }}">GitHub</a>
+                        <a class="button is-small is-light is-outlined" href="{{ site.linkedin }}">LinkedIn</a>
+                        <a class="button is-small is-light is-outlined" href="{{ site.instagram }}">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-3 has-background-grey-darker">
+
+            <!-- Copyright -->
+            <div class="has-text-centered is-size-7 has-text-grey-light">
+                <p>&copy; {{ site.year }} {{ site.short_name }}. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

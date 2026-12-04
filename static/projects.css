@@ -8,7 +8,6 @@
     --p-ph1: #ffd9a8;
     --p-ph2: #ffeed8;
 
-    background: var(--p-card);
     color: var(--p-ink);
     border-radius: 8px;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);

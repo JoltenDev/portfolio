@@ -1,0 +1,16 @@
+nav.buttons a.button {
+    position: relative;
+}
+
+nav.buttons a.button:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -0.45rem;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.4);
+    transform: translateY(-50%);
+    pointer-events: none;
+}

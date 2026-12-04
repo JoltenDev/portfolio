@@ -69,26 +69,3 @@ main .card {
   margin-left: auto;
   margin-right: auto;
 }
-
-.about-photo {
-  border-radius: 8px;
-
-  object-fit: cover;
-  object-position: center 25%;
-}
-
-.about-photo-2 {
-  border-radius: 8px;
-
-  object-fit: cover;
-  object-position: center 50%;
-}
-
-.message,
-.message .message-body {
-  background-color: transparent;
-}
-
-.message .message-header {
-  background-color: transparent;
-}

@@ -1,0 +1,32 @@
+<section id="about" class="section is-hidden">
+    <h2 class="title is-4 has-text-primary">About</h2>
+    <article class="message">
+        <div class="message-header">
+            <p class="title is-5 has-text-info">{{ site.name }}</p>
+            <p class="subtitle is-6 has-text-link">{{ site.handle }}</p>
+        </div>
+    </article>
+
+    {% for b in about.blocks %}
+    <article class="columns is-vcentered">
+        <div class="column is-three-quarters">
+            <article class="message">
+                <div class="message-body">
+                    {% if b.tags %}
+                    {% for t in b.tags %}<span class="tag is-primary">{{ t }}</span>
+                    {% endfor %}
+                    <br><br>
+                    {% endif %}
+                    {{ b.text }}
+                </div>
+            </article>
+        </div>
+        <div class="column">
+            <figure class="image is-4by3">
+                <img class="{{ b.image_class | default('about-photo') }}"
+                     src="{{ b.image }}" alt="{{ b.alt }}" loading="lazy" />
+            </figure>
+        </div>
+    </article>
+    {% endfor %}
+</section>

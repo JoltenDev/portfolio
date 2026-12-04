@@ -1,0 +1,30 @@
+<article class="project-card">
+    <div class="project-band">
+        <h3 class="project-title">{{ p.name }}</h3>
+    </div>
+    <div class="project-body">
+        <div class="project-media">
+            <span>Video preview</span>
+            {% if p.video %}
+            <video src="{{ p.video }}" autoplay loop muted playsinline preload="metadata" aria-label="{{ p.name }} gameplay preview"></video>
+            {% endif %}
+        </div>
+        <div class="project-info">
+            <div class="project-rolerow">
+                <h4 class="project-role">{{ p.role }}</h4>
+                <span class="project-time">{{ p.start }} – {{ p.end }}</span>
+            </div>
+            <p class="project-desc">{{ p.summary }}</p>
+            <ul class="project-team">
+                <li>
+                    <span class="project-team-name">{{ p.team }}</span>
+                    <span class="project-team-size">{{ p.team_size }} team members</span>
+                    <div class="project-tags">
+                        {% for t in p.tags %}<span class="project-tag">{{ t }}</span>{% endfor %}
+                    </div>
+                </li>
+            </ul>
+            <a class="project-link" href="{{ p.url }}" target="_blank" rel="noopener">View project</a>
+        </div>
+    </div>
+</article>

@@ -1,0 +1,23 @@
+{
+  "blocks": [
+    {
+      "tags": ["Chicago, IL", "East Lansing, MI"],
+      "text": "Software Engineer and student, focused on creating efficient and robust gameplay systems. Always prepared to tackle new challenges and problems in game development.",
+      "image": "dynamic/images/about/me2.jpg",
+      "alt": "Image of D'Antay Hawkins",
+      "image_class": "about-photo"
+    },
+    {
+      "text": "I grew up in the suburbs of Chicago, IL playing games like Kingdom Hearts, Sims, Wizard101, Monkey Island, and Ratchet & Clank. My favorite game of all time is easily The Wolf Among Us.",
+      "image": "dynamic/images/about/controller.png",
+      "alt": "Game controller",
+      "image_class": "about-photo-2"
+    },
+    {
+      "text": "Outside of playing/developing games I enjoy being active whenever I have free time or need a break from my screen. My preferred activities are working out and rollerblading.",
+      "image": "dynamic/images/about/rollerblades.webp",
+      "alt": "Rollerblades",
+      "image_class": "about-photo-2"
+    }
+  ]
+}
