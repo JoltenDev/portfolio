@@ -1,0 +1,58 @@
+.contact-card {
+    --c-band: #ffe3c2;
+    --c-accent: #f5a04a;
+    --c-accent-dark: #e08a2e;
+    --c-label: #cc6a0b;
+    --c-ink: #2b2b2b;
+    --c-muted: #777;
+    --c-border: #e3d3bf;
+
+    background: #fff;
+    color: var(--c-ink);
+    color-scheme: light;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+    max-width: 760px;
+}
+
+.contact-body { padding: 20px; }
+.contact-body .columns { margin-bottom: 0; }
+
+.contact-body .label {
+    color: var(--c-label);
+    font-weight: bold;
+}
+
+.contact-card .input,
+.contact-card .textarea,
+.contact-card .select select {
+    background-color: #fff;
+    color: var(--c-ink);
+    border-color: var(--c-border);
+}
+.contact-card .input::placeholder,
+.contact-card .textarea::placeholder { color: var(--c-muted); }
+
+.contact-card .input:focus,
+.contact-card .textarea:focus,
+.contact-card .select select:focus {
+    border-color: var(--c-accent);
+    box-shadow: 0 0 0 0.125em rgba(245, 160, 74, 0.3);
+}
+.contact-card .select:not(.is-multiple):not(.is-loading)::after { border-color: var(--c-accent-dark); }
+.contact-card .icon { color: var(--c-accent-dark); }
+
+.contact-submit {
+    background: var(--c-accent);
+    border-color: transparent;
+    color: #fff;
+    font-weight: bold;
+}
+.contact-submit:hover { background: var(--c-accent-dark); color: #fff; }
+.contact-clear {
+    background: var(--c-band);
+    border-color: transparent;
+    color: var(--c-ink);
+}
+.contact-clear:hover { background: #ffd6a8; }
