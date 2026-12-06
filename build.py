@@ -8,11 +8,19 @@ env = Environment(
 
 site = json.loads(pathlib.Path("site.json").read_text(encoding="utf-8"))
 
-projects = [
-    json.loads(p.read_text(encoding="utf-8"))
-    for p in pathlib.Path("projects").glob("*.json")
-]
-projects.sort(key=lambda p: p.get("order", 999))
+def load_projects(category):
+    folder = pathlib.Path("projects") / category
+    items = [
+        json.loads(p.read_text(encoding="utf-8"))
+        for p in folder.glob("*.json")
+    ]
+    items.sort(key=lambda p: p.get("order", 999))
+    return items
+
+projects = {
+    "games": load_projects("games"),
+    "ai": load_projects("ai"),
+}
 
 about = json.loads(pathlib.Path("about.json").read_text(encoding="utf-8"))
 

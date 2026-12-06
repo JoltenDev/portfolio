@@ -1,0 +1,17 @@
+<article class="project-card reel-card">
+    <div class="project-band">
+        <h3 class="project-title">Demo Reel 2026</h3>
+        <span class="project-meta">2:16</span>
+    </div>
+    <div class="reel-body">
+        <div class="project-media">
+            <span>Demo reel</span>
+            <video src="/dynamic/videos/demo-reel.mp4" controls playsinline preload="metadata" aria-label="Demo Reel"></video>
+        </div>
+    </div>
+</article>
+
+{# partials/projects/games.html #}
+{% for p in projects.games %}
+    {% include "partials/project-card.html" %}
+{% endfor %}

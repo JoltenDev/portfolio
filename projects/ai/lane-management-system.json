@@ -1,0 +1,13 @@
+{
+  "name": "Lane Management System",
+  "role": "Requirements Modeling",
+  "start": "Sep 2026",
+  "end": "Dec 2026",
+  "summary": "Wrote the requirements, UML models, and a browser based prototype simulating speed limits, driver overrides, and sensor failures.",
+  "team": "CSE 435, Michigan State University",
+  "team_size": 5,
+  "tags": ["Requirements Engineering", "UML", "Automotive", "Prototype"],
+  "video": "dynamic/videos/lane-management-system.mp4",
+  "url": "#",
+  "order": 2
+}

@@ -1,20 +1,15 @@
 <section id="projects" class="section is-hidden">
     <h2 class="title is-4 has-text-primary">Projects</h2>
 
-    <article class="project-card reel-card">
-        <div class="project-band">
-            <h3 class="project-title">Demo Reel 2026</h3>
-            <span class="project-meta">2:16</span>
-        </div>
-        <div class="reel-body">
-            <div class="project-media">
-                <span>Demo reel</span>
-                <video src="/dynamic/videos/demo-reel.mp4" controls playsinline preload="metadata" aria-label="Demo Reel"></video>
-            </div>
-        </div>
-    </article>
+    <nav class="buttons is-centered project-tabs" role="tablist" aria-label="Project categories">
+        <a class="button is-ghost has-text-primary-45 is-active" role="tab" href="#projects" data-tab="games" aria-selected="true" aria-controls="panel-games">Games</a>
+        <a class="button is-ghost has-text-primary-45" role="tab" href="#projects" data-tab="ai" aria-selected="false" aria-controls="panel-ai" tabindex="-1">AI</a>
+    </nav>
 
-    {% for p in projects %}
-        {% include "partials/project-card.html" %}
-    {% endfor %}
+    <div id="panel-games" class="project-panel" role="tabpanel" aria-labelledby="tab-games">
+        {% include "partials/projects/games.html" %}
+    </div>
+    <div id="panel-ai" class="project-panel" role="tabpanel" aria-labelledby="tab-ai" hidden>
+        {% include "partials/projects/ai.html" %}
+    </div>
 </section>

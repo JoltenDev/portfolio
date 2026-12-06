@@ -1,0 +1,6 @@
+{# partials/projects/ai.html #}
+{% for p in projects.ai %}
+    {% include "partials/project-card.html" %}
+{% else %}
+    <p class="has-text-centered has-text-grey">More AI projects coming soon.</p>
+{% endfor %}

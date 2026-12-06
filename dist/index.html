@@ -105,21 +105,28 @@
     <section id="projects" class="section is-hidden">
     <h2 class="title is-4 has-text-primary">Projects</h2>
 
-    <article class="project-card reel-card">
-        <div class="project-band">
-            <h3 class="project-title">Demo Reel 2026</h3>
-            <span class="project-meta">2:16</span>
-        </div>
-        <div class="reel-body">
-            <div class="project-media">
-                <span>Demo reel</span>
-                <video src="/dynamic/videos/demo-reel.mp4" controls playsinline preload="metadata" aria-label="Demo Reel"></video>
-            </div>
-        </div>
-    </article>
+    <nav class="buttons is-centered project-tabs" role="tablist" aria-label="Project categories">
+        <a class="button is-ghost has-text-primary-45 is-active" role="tab" href="#projects" data-tab="games" aria-selected="true" aria-controls="panel-games">Games</a>
+        <a class="button is-ghost has-text-primary-45" role="tab" href="#projects" data-tab="ai" aria-selected="false" aria-controls="panel-ai" tabindex="-1">AI</a>
+    </nav>
 
-    
-        <article class="project-card">
+    <div id="panel-games" class="project-panel" role="tabpanel" aria-labelledby="tab-games">
+        <article class="project-card reel-card">
+    <div class="project-band">
+        <h3 class="project-title">Demo Reel 2026</h3>
+        <span class="project-meta">2:16</span>
+    </div>
+    <div class="reel-body">
+        <div class="project-media">
+            <span>Demo reel</span>
+            <video src="/dynamic/videos/demo-reel.mp4" controls playsinline preload="metadata" aria-label="Demo Reel"></video>
+        </div>
+    </div>
+</article>
+
+
+
+    <article class="project-card">
     <div class="project-band">
         <h3 class="project-title">Volley Guns</h3>
     </div>
@@ -149,8 +156,8 @@
         </div>
     </div>
 </article>
-    
-        <article class="project-card">
+
+    <article class="project-card">
     <div class="project-band">
         <h3 class="project-title">Ancient Olympics</h3>
     </div>
@@ -180,8 +187,8 @@
         </div>
     </div>
 </article>
-    
-        <article class="project-card">
+
+    <article class="project-card">
     <div class="project-band">
         <h3 class="project-title">BIG SWORD</h3>
     </div>
@@ -211,8 +218,8 @@
         </div>
     </div>
 </article>
-    
-        <article class="project-card">
+
+    <article class="project-card">
     <div class="project-band">
         <h3 class="project-title">Flame&#39;s Card Game</h3>
     </div>
@@ -242,7 +249,74 @@
         </div>
     </div>
 </article>
-    
+
+    </div>
+    <div id="panel-ai" class="project-panel" role="tabpanel" aria-labelledby="tab-ai" hidden>
+        
+
+    <article class="project-card">
+    <div class="project-band">
+        <h3 class="project-title">Steady Planner</h3>
+    </div>
+    <div class="project-body">
+        <div class="project-media">
+            <span>Video preview</span>
+            
+            <video src="dynamic/videos/steady-planner.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Steady Planner gameplay preview"></video>
+            
+        </div>
+        <div class="project-info">
+            <div class="project-rolerow">
+                <h4 class="project-role">AI Backend Engineer</h4>
+                <span class="project-time">Sep 2026 – Dec 2026</span>
+            </div>
+            <p class="project-desc">Designed the database and backend for an AI integrated planner, integrating an LLM to generate personalized schedules.</p>
+            <ul class="project-team">
+                <li>
+                    <span class="project-team-name">AI Club, Michigan State University</span>
+                    <span class="project-team-size">4 team members</span>
+                    <div class="project-tags">
+                        <span class="project-tag">Qwen 3.5</span><span class="project-tag">RunPod</span><span class="project-tag">Supabase</span><span class="project-tag">React</span><span class="project-tag">Backend</span>
+                    </div>
+                </li>
+            </ul>
+            <a class="project-link" href="#" target="_blank" rel="noopener">View project</a>
+        </div>
+    </div>
+</article>
+
+    <article class="project-card">
+    <div class="project-band">
+        <h3 class="project-title">Lane Management System</h3>
+    </div>
+    <div class="project-body">
+        <div class="project-media">
+            <span>Video preview</span>
+            
+            <video src="dynamic/videos/lane-management-system.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Lane Management System gameplay preview"></video>
+            
+        </div>
+        <div class="project-info">
+            <div class="project-rolerow">
+                <h4 class="project-role">Requirements Modeling</h4>
+                <span class="project-time">Sep 2026 – Dec 2026</span>
+            </div>
+            <p class="project-desc">Wrote the requirements, UML models, and a browser based prototype simulating speed limits, driver overrides, and sensor failures.</p>
+            <ul class="project-team">
+                <li>
+                    <span class="project-team-name">CSE 435, Michigan State University</span>
+                    <span class="project-team-size">5 team members</span>
+                    <div class="project-tags">
+                        <span class="project-tag">Requirements Engineering</span><span class="project-tag">UML</span><span class="project-tag">Automotive</span><span class="project-tag">Prototype</span>
+                    </div>
+                </li>
+            </ul>
+            <a class="project-link" href="#" target="_blank" rel="noopener">View project</a>
+        </div>
+    </div>
+</article>
+
+    </div>
 </section>
     <section id="contact" class="section is-hidden">
     <h2 class="title is-4 has-text-primary">Contact</h2>

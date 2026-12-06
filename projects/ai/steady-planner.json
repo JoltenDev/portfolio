@@ -1,0 +1,13 @@
+{
+  "name": "Steady Planner",
+  "role": "AI Backend Engineer",
+  "start": "Sep 2026",
+  "end": "Dec 2026",
+  "summary": "Designed the database and backend for an AI integrated planner, integrating an LLM to generate personalized schedules.",
+  "team": "AI Club, Michigan State University",
+  "team_size": 4,
+  "tags": ["Qwen 3.5", "RunPod", "Supabase", "React", "Backend"],
+  "video": "dynamic/videos/steady-planner.mp4",
+  "url": "#",
+  "order": 1
+}
