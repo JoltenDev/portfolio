@@ -1,0 +1,13 @@
+{
+  "name": "Flame's Card Game",
+  "role": "Gameplay & Tools Engineer",
+  "start": "Sep 2026",
+  "end": "Indef",
+  "summary": "Built gameplay & tabletop systems, creating a dynamic card game with realtime features.",
+  "team": "Independent",
+  "team_size": 2,
+  "tags": ["Unity", "Tabletop", "Tools", "Gameplay", "Game Development"],
+  "video": "dynamic/videos/flames-card-game.mp4",
+  "url": "#",
+  "order": 4
+}

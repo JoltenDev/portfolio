@@ -1,0 +1,13 @@
+{
+  "name": "BIG SWORD",
+  "role": "Gameplay Engineer & Designer",
+  "start": "Nov 2026",
+  "end": "Indef",
+  "summary": "Designed & built gameplay, ai/npc behavioral systems. Notably a linear chunk generator",
+  "team": "Independent",
+  "team_size": 1,
+  "tags": ["Unreal Engine", "Gameplay", "AI", "Game Development", "Chunk Generation"],
+  "video": "dynamic/videos/big-sword.mp4",
+  "url": "#",
+  "order": 3
+}
